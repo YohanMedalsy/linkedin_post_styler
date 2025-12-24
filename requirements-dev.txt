@@ -1,0 +1,18 @@
+-r requirements-common.txt
+
+# Development server and hot reload
+uvicorn[standard]==0.35.0
+watchfiles==1.1.0
+
+# Development tools
+pytest==8.4.1
+pytest-asyncio==1.1.0
+aiosqlite==0.21.0
+ipython==8.22.1
+black==24.4.2
+isort==5.13.2
+mypy==1.9.0
+flake8==7.0.0
+
+# Make sure CPU-only torch is used
+--extra-index-url https://download.pytorch.org/whl/cpu

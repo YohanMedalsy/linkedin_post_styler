@@ -1,0 +1,11 @@
+# This file is deprecated. Please use the modular requirements structure:
+#
+# - requirements-common.txt  - Core dependencies for both dev and prod
+# - requirements-dev.txt     - Development dependencies (includes common + dev tools)
+# - requirements-prod.txt    - Production dependencies (includes common + prod tools)
+#
+# For development: pip install -r requirements-dev.txt
+# For production:  pip install -r requirements-prod.txt
+
+# For backward compatibility, this file now includes development dependencies
+-r requirements-dev.txt
